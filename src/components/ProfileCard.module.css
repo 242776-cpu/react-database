@@ -1,0 +1,109 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgb(15 23 42 / 7%);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgb(15 23 42 / 13%);
+}
+
+.card.available {
+  border-top: 4px solid #16a34a;
+}
+
+.card.unavailable {
+  border-top: 4px solid #9ca3af;
+  opacity: 0.88;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.role {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.email {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.levelText {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.levelBar {
+  height: 8px;
+  overflow: hidden;
+  background: #e5e7eb;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.levelFill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: inherit;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.noSkills {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.contactBtn {
+  margin-bottom: auto;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contactBtn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.availability {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.card.available .availability {
+  color: #166534;
+}
+
+.card.unavailable .availability {
+  color: #6b7280;
+}
